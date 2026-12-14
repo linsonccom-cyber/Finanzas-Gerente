@@ -1,0 +1,32 @@
+INGRESOS Y GASTOS - App para el celular
+=======================================
+
+PASO 1 - Subir la app a internet (gratis, una sola vez)
+ 1. Entra a https://github.com con tu cuenta.
+ 2. Arriba a la derecha: "+" -> "New repository".
+ 3. Nombre: finanzas   -  Marca "Public"  -  pulsa "Create repository".
+ 4. En la página que aparece, pulsa el enlace "uploading an existing file".
+ 5. Arrastra TODOS los archivos de esta carpeta (index.html, manifest.json, sw.js
+    y los 4 .png). Abajo pulsa "Commit changes".
+ 6. Ve a "Settings" -> "Pages" (menú izquierdo).
+    En "Branch" elige "main" y "/ (root)" -> "Save".
+ 7. Espera 1 o 2 minutos y recarga esa página: aparecerá la dirección de tu app,
+    algo como  https://TU-USUARIO.github.io/finanzas/
+
+PASO 2 - Instalarla en el celular
+ Abre esa dirección en el celular:
+  - iPhone: en Safari -> botón Compartir -> "Agregar a pantalla de inicio".
+  - Android: en Chrome -> menú (tres puntos) -> "Instalar app" o
+    "Agregar a pantalla principal".
+ Aparece el ícono "Finanzas". Desde ahí se abre a pantalla completa y
+ funciona aunque no haya internet.
+
+IMPORTANTE SOBRE LOS DATOS
+ - Los datos se guardan SOLO en ese celular. No se suben a internet ni a GitHub:
+   nadie más puede verlos, aunque la dirección sea pública.
+ - Si se borra la app o los datos del navegador, se pierden. Por eso:
+   Ajustes -> "Guardar copia" de vez en cuando (la app lo recuerda cada mes).
+ - Para pasar los datos a otro celular o a la computadora:
+   "Guardar copia" en uno y "Restaurar copia" en el otro.
+ - En iPhone, usa la app SIEMPRE desde el ícono (no desde Safari):
+   son dos espacios de datos distintos.
